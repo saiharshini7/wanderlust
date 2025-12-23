@@ -1,0 +1,7 @@
+{
+  "name": "WanderLust - Premium Travel & Tourism Platform",
+  "description": "A high-end travel application for booking tours, managing trips, and AI-powered travel mentoring using Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
